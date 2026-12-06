@@ -1,0 +1,1 @@
+-keep class com.yadea.screenhelper.v2.protocol.** { *; }
